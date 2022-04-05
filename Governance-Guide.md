@@ -1,5 +1,7 @@
 Welcome to the governances wiki!
 
+Below you will find links leading to each individual governance wiki.
+
 | Governance | Version |
 | - | - |
 | [Income Verification](https://github.com/solidstateops/governance-income-verification/wiki/Income-Verification-Governance) | 1.0 |
